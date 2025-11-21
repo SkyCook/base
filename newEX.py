@@ -22,5 +22,5 @@ if com == 1:
 elif com == 2:
     print('Введите название предмета:')
     sub = input('')
-    cursor.execute('SELECT name FROM student WHERE subject=')
+    cursor.execute('SELECT name FROM student WHERE subject=?',(sub))
     print(cursor.fetchall())
